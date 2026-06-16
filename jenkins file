@@ -8,7 +8,7 @@ pipeline {
     SONAR_PROJECT_NAME = 'static-web-app'
 
     NGINX_USER = 'ec2-user'
-    NGINX_HOST = '98.92.109.2'
+    NGINX_HOST = '98.92.18.35'
     NGINX_PATH = '/usr/share/nginx/html'
 
     
